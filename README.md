@@ -4,7 +4,7 @@
 
 # Cat's Out-of-Office
 
-Rani is away until Monday, so the cat has taken over her desk — giving up its sunny windowsill, sleeping on her keyboard 214 times, and approving every meeting from her warm chair.
+While Rani is out and not due back before Monday, her cat has installed itself as the stand-in boss: fourteen meeting invites have been rejected, her seat has been occupied as personal property, and the dog was elevated to 'Head of Blame' only to be dismissed from the post twice.
 
 The joke is the quiet promotion: a helpful auto-reply slowly becomes a takeover, until the cat — not Rani — is running the calendar.
 

@@ -1,6 +1,6 @@
 import os
 
-LINE = "Auto-reply: Rani returns Monday. I surrendered my sunny windowsill, slept on her keyboard 214 times, and now approve all meetings from her warm chair — the cat."
+LINE = "Auto-reply: Rani returns Monday. I am acting manager: declined 14 meetings, claimed her chair, promoted the dog to Head of Blame, then fired him twice."
 
 
 def main():
